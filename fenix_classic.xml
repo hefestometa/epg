@@ -40,6 +40,7 @@
       <composer>Roy Webb</composer>
     </credits>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <length units="seconds">5420</length>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
@@ -138,6 +139,7 @@
     </credits>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <length units="seconds">6332</length>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
@@ -376,6 +378,7 @@
       <composer>Willy Brezza</composer>
     </credits>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <length units="seconds">5482</length>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
@@ -2248,6 +2251,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -2345,6 +2349,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -2417,6 +2422,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -2457,6 +2463,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -2535,6 +2542,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -2654,6 +2662,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -2748,6 +2757,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -2898,6 +2908,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -2936,6 +2947,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -3343,6 +3355,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -4578,6 +4591,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -4671,6 +4685,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -4743,6 +4758,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -4780,6 +4796,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -4820,6 +4837,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -4898,6 +4916,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -5013,6 +5032,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -5111,6 +5131,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -5261,6 +5282,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -5672,6 +5694,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -6908,6 +6931,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -7001,6 +7025,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -7073,6 +7098,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -7113,6 +7139,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -7195,6 +7222,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -7310,6 +7338,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -7404,6 +7433,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -7558,6 +7588,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -7969,6 +8000,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -9200,6 +9232,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -9297,6 +9330,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -9369,6 +9403,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -9409,6 +9444,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -9487,6 +9523,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -9606,6 +9643,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -9700,6 +9738,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -9854,6 +9893,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -10261,6 +10301,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -11496,6 +11537,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -11589,6 +11631,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -11665,6 +11708,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -11705,6 +11749,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -11783,6 +11828,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -11898,6 +11944,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -11996,6 +12043,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -12146,6 +12194,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -12557,6 +12606,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -13792,6 +13842,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -13885,6 +13936,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -13957,6 +14009,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -13997,6 +14050,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -14080,6 +14134,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -14195,6 +14250,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -14289,6 +14345,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -14443,6 +14500,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -14854,6 +14912,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -16085,6 +16144,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -16182,6 +16242,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -16254,6 +16315,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -16294,6 +16356,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -16372,6 +16435,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -16491,6 +16555,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -16585,6 +16650,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -16739,6 +16805,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -17146,6 +17213,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -18381,6 +18449,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -18474,6 +18543,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -18550,6 +18620,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -18590,6 +18661,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -18668,6 +18740,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -18783,6 +18856,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -18881,6 +18955,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -19031,6 +19106,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -19442,6 +19518,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -20677,6 +20754,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -20770,6 +20848,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -20842,6 +20921,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -20882,6 +20962,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -20965,6 +21046,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -21080,6 +21162,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -21174,6 +21257,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -21328,6 +21412,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -21739,6 +21824,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -22970,6 +23056,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -23067,6 +23154,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -23139,6 +23227,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -23179,6 +23268,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -23257,6 +23347,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -23376,6 +23467,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -23470,6 +23562,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -23624,6 +23717,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -24031,6 +24125,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -24060,6 +24155,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -25291,6 +25387,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -25384,6 +25481,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -25460,6 +25558,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -25500,6 +25599,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -25578,6 +25678,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -25693,6 +25794,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -25791,6 +25893,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -25941,6 +26044,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -26352,6 +26456,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -27587,6 +27692,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -27680,6 +27786,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -27752,6 +27859,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -27792,6 +27900,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -27875,6 +27984,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -27990,6 +28100,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -28084,6 +28195,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -28238,6 +28350,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -28649,6 +28762,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -29880,6 +29994,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -29977,6 +30092,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -30049,6 +30165,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -30089,6 +30206,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -30167,6 +30285,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -30286,6 +30405,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -30380,6 +30500,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -30534,6 +30655,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -30941,6 +31063,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -30970,6 +31093,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -32201,6 +32325,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -32294,6 +32419,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -32326,6 +32452,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -32398,6 +32525,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -32438,6 +32566,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -32516,6 +32645,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -32631,6 +32761,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -32657,6 +32788,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -32751,6 +32883,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -32901,6 +33034,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -33312,6 +33446,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -34547,6 +34682,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -34640,6 +34776,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -34712,6 +34849,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -34752,6 +34890,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -34835,6 +34974,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -34950,6 +35090,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -35044,6 +35185,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -35090,6 +35232,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -35240,6 +35383,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -35651,6 +35795,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -36882,6 +37027,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -36910,6 +37056,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -37003,6 +37150,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -37075,6 +37223,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -37115,6 +37264,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -37193,6 +37343,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -37312,6 +37463,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -37406,6 +37558,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -37560,6 +37713,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -37971,6 +38125,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -39202,6 +39357,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -39299,6 +39455,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -39371,6 +39528,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -39411,6 +39569,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -39489,6 +39648,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -39608,6 +39768,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -39702,6 +39863,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -39852,6 +40014,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -40263,6 +40426,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -41498,6 +41662,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -41591,6 +41756,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -41663,6 +41829,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -41703,6 +41870,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -41734,6 +41902,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -41812,6 +41981,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -41927,6 +42097,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -42021,6 +42192,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -42067,6 +42239,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -42217,6 +42390,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -42628,6 +42802,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -43863,6 +44038,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -43956,6 +44132,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -44028,6 +44205,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -44068,6 +44246,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -44146,6 +44325,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -44176,6 +44356,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -44291,6 +44472,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -44385,6 +44567,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -44539,6 +44722,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -44950,6 +45134,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -46182,6 +46367,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -46279,6 +46465,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -46351,6 +46538,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -46391,6 +46579,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -46469,6 +46658,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -46588,6 +46778,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -46682,6 +46873,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -46832,6 +47024,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -46870,6 +47063,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -47277,6 +47471,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -48512,6 +48707,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -48605,6 +48801,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -48677,6 +48874,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -48714,6 +48912,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -48754,6 +48953,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -48832,6 +49032,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -48947,6 +49148,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -49045,6 +49247,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -49195,6 +49398,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -49606,6 +49810,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -50842,6 +51047,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -50935,6 +51141,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -51007,6 +51214,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -51047,6 +51255,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -51125,6 +51334,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -51155,6 +51365,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -51270,6 +51481,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -51364,6 +51576,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -51518,6 +51731,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -51929,6 +52143,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -53160,6 +53375,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -53257,6 +53473,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -53329,6 +53546,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -53369,6 +53587,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -53447,6 +53666,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -53566,6 +53786,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -53660,6 +53881,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -53810,6 +54032,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -53848,6 +54071,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -54255,6 +54479,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -55490,6 +55715,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -55583,6 +55809,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -55655,6 +55882,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -55692,6 +55920,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -55732,6 +55961,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -55810,6 +56040,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -55925,6 +56156,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -56023,6 +56255,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -56173,6 +56406,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -56585,6 +56819,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -57821,6 +58056,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -57914,6 +58150,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -57986,6 +58223,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -58026,6 +58264,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -58108,6 +58347,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -58223,6 +58463,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -58317,6 +58558,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -58471,6 +58713,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -58882,6 +59125,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -60113,6 +60357,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -60210,6 +60455,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -60282,6 +60528,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -60322,6 +60569,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -60400,6 +60648,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -60519,6 +60768,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -60613,6 +60863,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -60767,6 +61018,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -61174,6 +61426,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -62409,6 +62662,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -62502,6 +62756,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -62578,6 +62833,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -62618,6 +62874,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -62696,6 +62953,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -62811,6 +63069,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -62909,6 +63168,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -63059,6 +63319,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -63470,6 +63731,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -64705,6 +64967,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -64798,6 +65061,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -64870,6 +65134,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -64910,6 +65175,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -64993,6 +65259,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -65108,6 +65375,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -65202,6 +65470,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -65356,6 +65625,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -65767,6 +66037,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -66998,6 +67269,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -67095,6 +67367,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -67167,6 +67440,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -67207,6 +67481,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -67285,6 +67560,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -67404,6 +67680,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -67498,6 +67775,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -67652,6 +67930,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -68059,6 +68338,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -69294,6 +69574,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -69387,6 +69668,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -69463,6 +69745,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -69503,6 +69786,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -69581,6 +69865,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -69696,6 +69981,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -69794,6 +70080,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -69944,6 +70231,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -70355,6 +70643,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -71590,6 +71879,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -71683,6 +71973,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -71755,6 +72046,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -71795,6 +72087,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -71878,6 +72171,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -71993,6 +72287,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -72087,6 +72382,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -72241,6 +72537,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -72652,6 +72949,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -73883,6 +74181,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -73980,6 +74279,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -74052,6 +74352,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -74092,6 +74393,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -74170,6 +74472,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -74289,6 +74592,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -74383,6 +74687,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -74537,6 +74842,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -74944,6 +75250,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -74973,6 +75280,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -76206,6 +76514,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -76299,6 +76608,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -76331,6 +76641,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -76403,6 +76714,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -76443,6 +76755,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -76521,6 +76834,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -76636,6 +76950,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -76662,6 +76977,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -76756,6 +77072,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -76906,6 +77223,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -77317,6 +77635,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -78552,6 +78871,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -78645,6 +78965,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -78717,6 +79038,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -78757,6 +79079,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -78840,6 +79163,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -78955,6 +79279,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -79049,6 +79374,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -79203,6 +79529,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -79614,6 +79941,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -80845,6 +81173,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -80873,6 +81202,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -80966,6 +81296,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -81038,6 +81369,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -81078,6 +81410,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -81156,6 +81489,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -81275,6 +81609,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -81369,6 +81704,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -81523,6 +81859,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -81930,6 +82267,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -81959,6 +82297,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -83190,6 +83529,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -83283,6 +83623,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -83315,6 +83656,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -83387,6 +83729,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -83427,6 +83770,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -83505,6 +83849,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -83620,6 +83965,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -83646,6 +83992,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -83740,6 +84087,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -83890,6 +84238,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -84301,6 +84650,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
@@ -85536,6 +85886,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0042279/</url>
     <url>https://www.wikidata.org/wiki/Q3032792</url>
     <country>Estados Unidos</country>
@@ -85629,6 +85980,7 @@
     <category lang="pt">Filme</category>
     <category>drama</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0047136/</url>
     <url>https://www.wikidata.org/wiki/Q59318</url>
     <country>Estados Unidos</country>
@@ -85701,6 +86053,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0061619/</url>
     <url>https://www.wikidata.org/wiki/Q1324120</url>
     <country>Estados Unidos</country>
@@ -85741,6 +86094,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>cinema western</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0052993/</url>
     <url>https://www.wikidata.org/wiki/Q1199445</url>
     <country>Estados Unidos</country>
@@ -85824,6 +86178,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0058202/</url>
     <url>https://www.wikidata.org/wiki/Q1937342</url>
     <country>França</country>
@@ -85939,6 +86294,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0062065/</url>
     <url>https://www.wikidata.org/wiki/Q1218422</url>
     <country>Itália</country>
@@ -86033,6 +86389,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -86079,6 +86436,7 @@
     <category>cinema western</category>
     <category>flashback film</category>
     <category>Western revisionista</category>
+    <orig-language>inglês</orig-language>
     <url>https://www.imdb.com/title/tt0056217/</url>
     <url>https://www.wikidata.org/wiki/Q555687</url>
     <country>Estados Unidos</country>
@@ -86229,6 +86587,7 @@
     <category>cinema western</category>
     <category>filme de ação</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0060315/</url>
     <url>https://www.wikidata.org/wiki/Q241811</url>
     <country>Espanha</country>
@@ -86640,6 +86999,7 @@
     </credits>
     <category lang="pt">Filme</category>
     <category>western spaghetti</category>
+    <orig-language>italiano</orig-language>
     <url>https://www.imdb.com/title/tt0069479/</url>
     <url>https://www.wikidata.org/wiki/Q1304509</url>
     <country>Itália</country>
